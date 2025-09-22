@@ -1,0 +1,51 @@
+Category,Complaint Text,Severity
+Graveyard Manager,The grave was dug in the wrong location.,Critical
+Graveyard Manager,Grass and weeds are overgrown around the grave.,Non-Critical
+Graveyard Manager,A previously dug grave collapsed due to poor maintenance.,Critical
+Graveyard Manager,The headstone was misplaced by the staff.,Non-Critical
+Graveyard Manager,There is no proper lighting in the graveyard at night.,Non-Critical
+Graveyard Manager,The grave was left open for too long before the burial.,Critical
+Graveyard Manager,Waterlogging has damaged the graves after heavy rain.,Critical
+Graveyard Manager,Unauthorized graves have been added without notice.,Non-Critical
+Graveyard Manager,Grave marker is missing despite prior request.,Non-Critical
+Graveyard Manager,The burial site was vandalized due to poor security.,Critical
+Morgue,Bodies are not being stored at the correct temperature.,Critical
+Morgue,The morgue had no available freezers for new bodies.,Critical
+Morgue,Family members were not allowed to identify the body.,Critical
+Morgue,Delayed handover of the body due to paperwork issues.,Non-Critical
+Morgue,Unpleasant odor due to lack of proper cleaning.,Non-Critical
+Morgue,Incorrect body was given to the family by mistake.,Critical
+Morgue,Morgue staff was rude and uncooperative.,Non-Critical
+Morgue,Morgue ran out of embalming chemicals.,Critical
+Morgue,Electricity failure led to bodies decomposing.,Critical
+Morgue,Morgue staff demanded extra money for priority service.,Critical
+Caterer,Food arrived 30 minutes late.,Non-Critical
+Caterer,Wrong order was delivered to the funeral.,Non-Critical
+Caterer,The food was spoiled and smelled bad.,Critical
+Caterer,Not enough food was provided despite full payment.,Critical
+Caterer,Serving staff was late and unprofessional.,Non-Critical
+Caterer,Caterers left without cleaning up after serving.,Non-Critical
+Caterer,Water bottles were not provided as requested.,Non-Critical
+Caterer,Vegetarian guests were not provided alternative food.,Non-Critical
+Caterer,The food ran out before all guests were served.,Critical
+Caterer,Caterer increased the price last minute.,Critical
+Transporter,The ambulance never showed up on time.,Critical
+Transporter,"The driver took a longer route, delaying the funeral.",Non-Critical
+Transporter,Vehicle was in poor condition and broke down midway.,Critical
+Transporter,The hearse was not cleaned properly before arrival.,Non-Critical
+Transporter,The driver asked for extra payment before leaving.,Critical
+Transporter,Transport service was canceled last minute.,Critical
+Transporter,No proper seating for family members in the vehicle.,Non-Critical
+Transporter,Ambulance had no fuel and delayed transport.,Critical
+Transporter,Wrong destination was entered by the driver.,Non-Critical
+Transporter,"No cooling system in the hearse, body deteriorated.",Critical
+Monetary Issues,They charged me more than the agreed amount.,Non-Critical
+Monetary Issues,Extra charges were added without prior notice.,Critical
+Monetary Issues,I was asked to pay in cash despite online booking.,Non-Critical
+Monetary Issues,Hidden service charges were added to the final bill.,Critical
+Monetary Issues,They refused to provide a receipt for payment.,Non-Critical
+Monetary Issues,Overcharging for grave digging services.,Critical
+Monetary Issues,"Advance payment was taken, but no service was provided.",Critical
+Monetary Issues,The refund was delayed for over a month.,Non-Critical
+Monetary Issues,Bribes were demanded for faster service.,Critical
+Monetary Issues,"Double booking was done, and I had to pay twice.",Critical
